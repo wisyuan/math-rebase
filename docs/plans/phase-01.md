@@ -84,5 +84,7 @@ $$
 
 每次交付按[归档规则](../architecture.md)更新课题记录，并按[复核流程](../README.md)运行构建、回归测试和证明重放。引用预印本时需标明版本及定理号。尚未形式化的结果作为显式假设，关键线性规划保留可核验的有理数证书。有限副本上的偏差不能单独决定渐近下界。
 
+验收时对照其他路线已发布的结论。经核实重复或等价的工作应出具[归并报告](../reports/README.md)，以最早发布的编号计为一项成果。独立证明分别记录。同一结论的等价表述不能单独满足第四季度的跨领域独立应用要求。
+
 - 主线对照《Arithmetic tensor geometry》2026 年 12 月 11 日版[定理 1.1、推论 1.2](https://raw.githubusercontent.com/openai/math/main/preprints/Arithmetic-tensor-geometry-December-11-2026/paper.pdf#page=3)、[定理 2.1](https://raw.githubusercontent.com/openai/math/main/preprints/Arithmetic-tensor-geometry-December-11-2026/paper.pdf#page=6)和[附录 A](https://raw.githubusercontent.com/openai/math/main/preprints/Arithmetic-tensor-geometry-December-11-2026/paper.pdf#page=92)。参照[公开形式化范围说明](https://github.com/openai/math/blob/main/lean/docs/382.md)区分论文陈述与已核验陈述。
 - 稳定子熵锥与秘密共享参照 [Song 与 Cao，2610.18905v2](https://arxiv.org/abs/2610.18905v2)。混合线性模型参照 [Khazaei，2608.09543v1](https://arxiv.org/abs/2608.09543v1)。着手攻关前复查后续版本和相关工作。
