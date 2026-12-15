@@ -10,5 +10,5 @@ public import MathRebase.Examples.SevenPointCuts
 # MathRebase
 
 全库入口。按主题查阅定理及其假设，见 `docs/README.md`。
-第一阶段执行任务书见 `docs/plans/phase-01.md`。
+A、B、C 三条研究路线图见 `docs/roadmaps/`，统一课题登记表见 `docs/topics.md`。
 -/
