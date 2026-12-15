@@ -28,6 +28,8 @@ A、B、C 默认并行。各线根据自身证据决定何时验收、转向或�
 
 ## 新增课题与成果
 
+多人或多代理共同研究时，按[协作规则](../AGENTS.md)拆分问题、复核证明。可直接使用[派发、回报与小结模板](templates/research-round.md)。
+
 1. 在[登记表](topics.md)查找相同问题和已有别名。确需拆分时，在父项下登记新的正整数序号。用原课题号或新分配的编号在所属路线图中安排研究。
 2. 证明按数学主题放在 `MathRebase/`，经[全库入口](../MathRebase.lean)导出。测试放在 `MathRebaseTest/` 并从[测试入口](../MathRebaseTest.lean)导入。不同路线共用同一份证明。
 3. 结论定稿前可以只交付 Lean 代码，在登记表链接声明和测试入口。需要文字成果时使用[记录模板](templates/result.md)，按[编号与命名规则](architecture.md)归档到 `docs/results/<一级课题号>/<课题号>-<YYYYMMDD>-<简短标题>.md`。复核后更新登记表中的证据状态和受影响的路线图。
